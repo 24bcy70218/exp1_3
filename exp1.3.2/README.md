@@ -1,0 +1,1 @@
+Run:\n1. npm install\n2. npm install react-scripts\n3. npm start\nDemo roles: admin editor viewer
